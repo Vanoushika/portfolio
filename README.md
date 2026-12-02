@@ -1,6 +1,6 @@
 # Portfolio
 
-Personal portfolio website of **Anoushika Vennamaneni** — AI Full Stack Engineer.
+Personal portfolio website of **Anoushika V** — AI Full Stack Engineer.
 
 A single-page site presenting my experience, skills and projects, including my work on production RAG systems, LangChain/LangGraph agentic workflows, and FastAPI + React applications.
 
